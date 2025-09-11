@@ -3,7 +3,7 @@
 
 ## Preparation
 
-- Remove seeds
+- Remove seeds and store them.
 - Bake pumpkin/squash
 - Take out the inside of the pumpkin
 - Use 2 cups of pumpkin pulp per pie
@@ -29,6 +29,7 @@
 - Smash manually until somehow homogeneous
 - Add eggs and blend
 - Add evaporated milk and blend
+- Add seeds on top for extra crunch and nutrional value.
 
 
 ## Baking
